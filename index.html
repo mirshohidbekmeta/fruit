@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="uz"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Fruit Master 3D</title><link rel="icon" href="data:,"><link rel="stylesheet" href="style.css"></head>
+<body>
+<canvas id="game"></canvas>
+<header id="hud">
+ <div>Score<b id="score">0</b></div><div>Best score<b id="best">0</b></div><div>Lives<b id="lives"></b></div>
+ <div>Level<b id="level">1</b></div><div>Combo<b id="combo">0</b></div>
+ <nav><button id="sound" aria-label="Ovoz">🔊</button><button id="full" aria-label="To‘liq ekran">⛶</button><button id="pause">Pause</button></nav>
+</header>
+<aside id="cam"><canvas id="preview" width="320" height="240"></canvas><span id="status">Kamera o‘chiq</span></aside>
+<video id="video" playsinline muted></video>
+<main id="overlay"><section>
+ <h1 id="title">Fruit Master 3D</h1>
+ <p id="text">O‘ng qo‘lingizni kameraga ko‘rsating va ko‘rsatkich barmoq bilan mevalarni kesing. Bombaga tegmang.</p>
+ <div id="opts"><label>Qiyinlik <select id="diff"><option value="easy">Oson</option><option value="normal" selected>O‘rtacha</option><option value="hard">Qiyin</option></select></label>
+ <label>Sezgirlik <input id="sens" type="range" min="1.1" max="2.2" step="0.1" value="1.5"></label></div>
+ <button id="primary">Kamera bilan o‘ynash</button>
+ <button id="mouse" class="alt">Sichqoncha bilan o‘ynash</button>
+ <button id="retry" class="alt" hidden>Kamerani qayta ishga tushirish</button>
+</section></main>
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands@0.4.1675469240/hands.js" crossorigin="anonymous"></script>
+<script src="game.js"></script>
+</body></html>
